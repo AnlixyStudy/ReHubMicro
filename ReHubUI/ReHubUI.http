@@ -1,0 +1,6 @@
+@ReHubUI_HostAddress = http://localhost:5298
+
+GET {{ReHubUI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

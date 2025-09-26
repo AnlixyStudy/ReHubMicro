@@ -1,0 +1,7 @@
+/Users/alekseyburykin/Desktop/work/C#/ReHub/ReHubAuth/obj/Debug/net9.0/ReHubAuth.csproj.AssemblyReference.cache
+/Users/alekseyburykin/Desktop/work/C#/ReHub/ReHubAuth/obj/Debug/net9.0/ReHubAuth.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alekseyburykin/Desktop/work/C#/ReHub/ReHubAuth/obj/Debug/net9.0/ReHubAuth.AssemblyInfoInputs.cache
+/Users/alekseyburykin/Desktop/work/C#/ReHub/ReHubAuth/obj/Debug/net9.0/ReHubAuth.AssemblyInfo.cs
+/Users/alekseyburykin/Desktop/work/C#/ReHub/ReHubAuth/obj/Debug/net9.0/ReHubAuth.csproj.CoreCompileInputs.cache
+/Users/alekseyburykin/Desktop/work/C#/ReHub/ReHubAuth/obj/Debug/net9.0/ReHubAuth.MvcApplicationPartsAssemblyInfo.cs
+/Users/alekseyburykin/Desktop/work/C#/ReHub/ReHubAuth/obj/Debug/net9.0/ReHubAuth.MvcApplicationPartsAssemblyInfo.cache

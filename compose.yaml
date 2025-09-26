@@ -1,0 +1,18 @@
+﻿services:
+  rehubauth:
+    image: rehubauth
+    build:
+      context: .
+      dockerfile: ReHubAuth/Dockerfile
+
+  rehubui:
+    image: rehubui
+    build:
+      context: .
+      dockerfile: ReHubUI/Dockerfile
+
+  rehubdb:
+    image: rehubdb
+    build:
+      context: .
+      dockerfile: ReHubDB/Dockerfile

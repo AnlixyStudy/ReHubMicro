@@ -1,0 +1,51 @@
+syntax = "RecordsData";
+option csharp_namespace = "RecordsDataServiceApp";
+package greet;
+
+service RecordsData {
+  rpc AddRecord             (AddRecordRequest)             returns (AddRecordResponse);
+  rpc DeleteRecord          (DeleteRecordRequest)          returns (DeleteRecordResponse);
+  rpc ChangeDataTimeRecords (ChangeDataTimeRecordsRequest) returns (ChangeDataTimeRecordsResponse);
+  rpc Directions            (DirectionsRequest)            returns (DirectionsResponse);
+  rpc GoToHospital          (GoToHospitalRequest)          returns (GoToHospitalResponse);
+}
+
+message AddRecordRequest {
+  
+}
+
+message AddRecordResponse {
+  
+}
+
+message DeleteRecordRequest {
+  
+}
+
+message DeleteRecordResponse {
+  
+}
+
+message ChangeDataTimeRecordsRequest {
+  
+}
+
+message ChangeDataTimeRecordsResponse {
+  
+}
+
+message DirectionsRequest {
+  
+}
+
+message DirectionsResponse {
+  
+}
+
+message GoToHospitalRequest {
+  
+}
+
+message GoToHospitalResponse {
+  
+}

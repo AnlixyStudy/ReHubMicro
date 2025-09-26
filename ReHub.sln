@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReHubAuth", "ReHubAuth\ReHubAuth.csproj", "{FBB9D962-6990-42B6-B43F-809E56648AD4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{776E118E-8B26-4833-8203-EF70298B7D33}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReHubUI", "ReHubUI\ReHubUI.csproj", "{DDA75060-0E5A-43F7-8A07-1B5949C9BB84}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReHubDB", "ReHubDB\ReHubDB.csproj", "{7BA397A7-5A57-4BE1-9A29-3BB6B715B822}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FBB9D962-6990-42B6-B43F-809E56648AD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBB9D962-6990-42B6-B43F-809E56648AD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBB9D962-6990-42B6-B43F-809E56648AD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBB9D962-6990-42B6-B43F-809E56648AD4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DDA75060-0E5A-43F7-8A07-1B5949C9BB84}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDA75060-0E5A-43F7-8A07-1B5949C9BB84}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDA75060-0E5A-43F7-8A07-1B5949C9BB84}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDA75060-0E5A-43F7-8A07-1B5949C9BB84}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7BA397A7-5A57-4BE1-9A29-3BB6B715B822}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BA397A7-5A57-4BE1-9A29-3BB6B715B822}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BA397A7-5A57-4BE1-9A29-3BB6B715B822}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BA397A7-5A57-4BE1-9A29-3BB6B715B822}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

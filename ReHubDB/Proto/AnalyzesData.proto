@@ -1,0 +1,33 @@
+syntax = "AnalyzesData";
+option csharp_namespace = "AnalyzesDataServiceApp";
+package greet;
+
+service AnalyzesData {
+  rpc AnalyzesAdd    (AnalyzesAddRequest)    returns (AnalyzesAddResponse);
+  rpc AnalyzesDelete (AnalyzesDeleteRequest) returns (AnalyzesDeleteResponse);
+  rpc AnalyzesChange (AnalyzesChangeRequest) returns (AnalyzesChangeResponse);
+}
+
+message AnalyzesAddRequest {
+  
+}
+
+message AnalyzesAddResponse {
+  
+}
+
+message AnalyzesDeleteRequest {
+  
+}
+
+message AnalyzesDeleteResponse {
+  
+}
+
+message AnalyzesChangeRequest {
+  
+}
+
+message AnalyzesChangeResponse {
+  
+}

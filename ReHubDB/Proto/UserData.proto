@@ -1,0 +1,42 @@
+syntax = "UserData";
+option csharp_namespace = "UserDataServiceApp";
+package greet;
+
+service UserData {
+  rpc CreateUser         (CreateUserRequest)         returns (CreateUserResponse);
+  rpc DeleteUser         (DeleteUserRequest)         returns (DeleteUserResponse);
+  rpc ChangeUserPassword (ChangeUserPasswordRequest) returns (ChangeUserPasswordResponse);
+  rpc ChangeUserData     (ChangeUserDataRequest)     returns (ChangeUserDataResponse); // gender, name, lastname...
+}
+
+message CreateUserRequest {
+  
+}
+
+message CreateUserResponse {
+  
+}
+
+message DeleteUserRequest {
+  
+}
+
+message DeleteUserResponse {
+  
+}
+
+message ChangeUserPasswordRequest {
+  
+}
+
+message ChangeUserPasswordResponse {
+  
+}
+
+message ChangeUserDataRequest {
+  
+}
+
+message ChangeUserDataResponse {
+  
+}

@@ -10,11 +10,27 @@ service UserData {
 }
 
 message CreateUserRequest {
-  
+  int32 id = 1;
+  string name = 2;
+  string lastname = 3;
+  string secondName = 4;
+  string email = 5;
+  string phoneNumber = 6;
+  string medicalRecords = 7;
+  string birthDay = 8;
+  string genderId = 9;
 }
 
 message CreateUserResponse {
-  
+  bool seccess = 1;
+  string message = 2;
+  UserEmail user = 3;
+}
+
+message UserEmail {
+  int32 id = 1;
+  string name = 2;
+  string email = 3;
 }
 
 message DeleteUserRequest {
